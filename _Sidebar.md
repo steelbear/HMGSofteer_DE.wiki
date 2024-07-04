@@ -7,3 +7,13 @@
         <li>[[W1 - 07/04 (목)|회고0704]]</li>
     </ul>
 </details>
+<h1>[[What I Learnt|wil_main]]</h1>
+<details open><summary>Week1</summary>
+<ul>
+    <li>[[sqlite3 사용하기|w1_sqlite3]]</li>
+    <li>[[sqlite에서 다른 SQL|w1_sqlite_sql]]</li>
+    <li>[[python에서 Logging하기|w1_logging]]</li>
+    <li>[[sqlite에서 집계함수 정의하기|w1_sqlite_aggregation]]</li>
+    <li>[[BeautifulSoup4로 HTML Parsing|w1_bs4]]</li>
+</ul>
+</details>
