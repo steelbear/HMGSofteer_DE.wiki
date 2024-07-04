@@ -10,7 +10,7 @@
 # `ANY`와 `ALL`
 - `ANY`와 `ALL` 모두 지원하지 않지만 대체 가능
   - `ANY`는 `IN`으로 변경 가능
-    ```SQL
+```SQL
 SELECT ProductName FROM Products
 WHERE ProductID IN (SELECT ProductID
                     FROM [Order Details]
@@ -19,7 +19,7 @@ WHERE ProductID IN (SELECT ProductID
   - `ALL`은 몇가지 방법으로 대체 가능
     - 결국 결과가 동일한 쿼리로 변환 (MAX, MIN)
     - `COUNT` 함수를 이용한 방법
-      ```SQL
+```SQL
 SELECT ProductName, ProductID
 FROM Products P
 WHERE 
@@ -29,11 +29,11 @@ WHERE
 
 # `SELECT INTO`
 - `CREATE TABLE ... AS`로 대체 가능
-  ```SQL
+```SQL
 CREATE TABLE CustomersBackup2017 AS SELECT * FROM Customers;
 ```
 - 외부 데이터베이스는 `ATTACH DATABASE`로 불러올 수 있다
-  ```SQL
+```SQL
 ATTACH DATABASE 'northwind_bak.db' AS external_db;
 CREATE TABLE ProductsBackup AS SELECT * FROM external_db.Products;
 DETACH DATABASE external_db;
