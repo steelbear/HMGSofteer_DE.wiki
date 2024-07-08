@@ -14,7 +14,7 @@
     </ul>
 </details>
 <h1>[[What I Learnt|wil_main]]</h1>
-<details><summary>Week1</summary>
+<details open><summary>Week1</summary>
 <ul>
     <li>[[sqlite3 사용하기|w1_sqlite3]]</li>
     <li>[[sqlite에서 다른 SQL|w1_sqlite_sql]]</li>
